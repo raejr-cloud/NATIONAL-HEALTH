@@ -1,6 +1,6 @@
 # National Health Records Platform
 
-A Vite-hosted copy of the public landing page at [national-health-records-platform.vercel.app](https://national-health-records-platform.vercel.app/). The bundled page assets are served as-is so the published UI matches the reference.
+  prototype for the National Health Records Platform. The app includes the public landing page, citizen and guardian experiences, provider and laboratory workspaces, and national operations views.
 
 ## Run locally
 
@@ -18,16 +18,6 @@ npm run build
 npm run preview
 ```
 
-## Deploy
+This is a fictional-data demonstration prototype. It is not connected to a health-record backend and must not be used to enter or store real patient information.
 
-The project is linked to the `dabstackltd/natio0nal-health-record` Vercel project. Deploy the production build with:
 
-```bash
-npx vercel --prod
-```
-
-Vercel builds with `npm run build` and serves `dist`.
-
-## Prototype scope
-
-This is a demonstration prototype with fictional content only. It is not connected to a health-record backend and must not be used to enter or store real patient information.
